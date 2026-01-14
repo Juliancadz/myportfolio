@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Julian Caderao | Digital Marketing & GoHighLevel Expert</title>
+  <meta name="description" content="Julian Anthony Caderao – Senior Digital Marketing Specialist & GoHighLevel CRM Automation Expert. Helping businesses scale with smart systems, workflows, and marketing automation." />
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      color: #222;
+      background: #f9f9f9;
+    }
+    header {
+      background: #111;
+      color: #fff;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin-bottom: 10px;
+      font-size: 2.5rem;
+    }
+    header p {
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+      background: #fff;
+    }
+    section h2 {
+      margin-top: 0;
+      padding-top: 30px;
+      font-size: 1.8rem;
+    }
+    .services ul {
+      list-style: none;
+      padding: 0;
+    }
+    .services li {
+      padding: 10px 0;
+      border-bottom: 1px solid #eee;
+    }
+    .cta {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .cta a {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 12px 25px;
+      background: #fff;
+      color: #111;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 4px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Julian Anthony Caderao</h1>
+  <p>Digital Marketing Specialist & GoHighLevel CRM Automation Expert helping businesses streamline systems, generate leads, and scale with confidence.</p>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    My professional journey didn’t start in digital marketing—it started in music. I spent several years performing in hotels and clubs, where I developed discipline, adaptability, and strong people skills. Those qualities became the foundation of my career as I transitioned into customer service and eventually into digital marketing and CRM automation.
+  </p>
+  <p>
+    I worked as a Customer Service Representative at Sutherland Global, supporting Hilton Hotels guests worldwide. This role sharpened my communication skills, attention to detail, and ability to work efficiently in fast-paced, remote environments.
+  </p>
+  <p>
+    After discovering digital marketing, I spent over three years working with RV park businesses, focusing on SEO, social media marketing, lead generation, and paid ads. During this time, I became deeply specialized in GoHighLevel, evolving into a full-stack CRM automation expert.
+  </p>
+</section>
+
+<section id="blog">
+  <h2>My Journey into GoHighLevel & Automation</h2>
+  <p>
+    Today, I specialize in building and optimizing GoHighLevel systems that help businesses save time, improve follow-ups, and increase conversions. From workflow automation and pipeline management to landing pages, email campaigns, and CRM cleanup—I focus on creating systems that actually work.
+  </p>
+  <p>
+    I take pride in being proactive. Even when tasks are completed ahead of schedule, I review workflows, troubleshoot platforms, document processes, and identify opportunities for improvement. I believe that the best results come from anticipating needs, not just following instructions.
+  </p>
+  <p>
+    My goal is simple: to help business owners focus on growth while I handle the systems behind the scenes.
+  </p>
+</section>
+
+<section id="services" class="services">
+  <h2>What I Do</h2>
+  <ul>
+    <li>GoHighLevel CRM Setup & Optimization</li>
+    <li>Workflow & Automation Building</li>
+    <li>Landing Pages & Funnels</li>
+    <li>Email & SMS Campaigns</li>
+    <li>Lead Tracking & Pipeline Management</li>
+    <li>CRM Cleanup & Data Organization</li>
+    <li>Process Documentation & SOPs</li>
+  </ul>
+</section>
+
+<section id="work-style">
+  <h2>How I Work</h2>
+  <p>
+    I value clear communication, accountability, and results. I work comfortably with U.S. time zones, manage multiple tasks efficiently, and ensure that every hour logged delivers value. My approach is proactive, detail-oriented, and focused on long-term system stability.
+  </p>
+</section>
+
+<div class="cta">
+  <h2>Let’s Work Together</h2>
+  <p>If you’re looking for a reliable GoHighLevel expert who understands both marketing and automation, I’d love to connect.</p>
+  <a href="#">Contact Me</a>
+</div>
+
+<footer>
+  © 2026 Julian Anthony Caderao. All rights reserved.
+</footer>
+
+</body>
+</html>
